@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exclusive Luxury Real Estate - Finding Your Dream Home in Style">
+    <title>LuxeEstate | Premium Real Estate</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Favicon -->
+    <!-- <link rel="icon" type="image/png" href="assets/icons/favicon.png"> -->
+</head>
+
+<body>
+
+    <!-- ============================================ -->
+    <!-- NAVIGATION / HEADER                          -->
+    <!-- ============================================ -->
+    <header class="navbar">
+        <div class="container flex flex-between">
+            <div class="logo">
+                <a href="#">LuxeEstate</a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span class="hamburger">☰</span>
+            </button>
+            <nav class="nav-links">
+                <ul class="flex">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#agents">Agents</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline btn-sm">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============================================ -->
+        <!-- HERO SECTION                                 -->
+        <!-- ============================================ -->
+        <section id="hero" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1>Your real estate<br>journey starts here</h1>
+                <p>Find your dream home with our expert agents and exclusive listings.</p>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- SEARCH BAR SECTION (Below Hero)              -->
+        <!-- ============================================ -->
+        <section id="search" class="search-section">
+            <div class="container">
+                <div class="search-filter-container">
+                    <div class="search-tabs flex">
+                        <button class="tab active" data-tab="buy">Buy</button>
+                        <button class="tab" data-tab="rent">Rent</button>
+                        <button class="tab" data-tab="sell">Sell</button>
+                    </div>
+                    <div class="search-form grid grid-4">
+                        <div class="filter-group">
+                            <label>Location</label>
+                            <select class="form-input" id="location-select">
+                                <option value="">Select Location</option>
+                                <option value="Chennai">Chennai</option>
+                                <option value="Bengaluru">Bengaluru</option>
+                                <option value="Mumbai">Mumbai</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Type</label>
+                            <select class="form-input" id="type-select">
+                                <option value="">Select Type</option>
+                                <option value="Villa">Villa</option>
+                                <option value="Apartment">Apartment</option>
+                                <option value="Penthouse">Penthouse</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Price</label>
+                            <select class="form-input" id="price-select">
+                                <option value="">Select Price Range</option>
+                                <option value="50L-1Cr">₹50L - ₹1Cr</option>
+                                <option value="1Cr-5Cr">₹1Cr - ₹5Cr</option>
+                                <option value="5Cr+">₹5Cr+</option>
+                            </select>
+                        </div>
+                        <div class="filter-group flex flex-center items-end">
+                            <button class="btn btn-primary w-100" id="search-btn">Search</button>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- TRUST / STATS SECTION                        -->
+        <!-- ============================================ -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="grid grid-2 items-center">
+                    <div class="stats-text">
+                        <span class="badge">About Us</span>
+                        <h2>We are a trusted real estate agency helping people find their dream homes and investments.
+                        </h2>
+                        <p>Helping you find home, effortlessy.</p>
+                        <div class="stats-grid grid grid-2">
+                            <div class="stat-item">
+                                <h3>10k+</h3>
+                                <p>Properties Sold</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>250+</h3>
+                                <p>Expert Agents</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>99%</h3>
+                                <p>Client Satisfied</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>15+</h3>
+                                <p>Years Exp</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stats-image">
+                        <div class="img-wrapper glass">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800"
+                                alt="Modern Building">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- PROPERTY GRID SECTION                        -->
+        <!-- ============================================ -->
+        <section id="properties" class="property-grid-section surface">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge">Property</span>
+                    <h2>Explore all Property</h2>
+                </div>
+                <div class="grid grid-3 property-cards mt-m">
+                    <!-- Property Card 1 -->
+                    <div class="card" data-type="Villa" data-price="45000000" data-location="chennai">
+                        <div class="card-img img-zoom">
+                            <span class="tag">Pool View</span>
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800"
+                                alt="Villa">
+                        </div>
+                        <div class="card-content">
+                            <h3>Luxury Ocean Villa</h3>
+                            <p class="location">ECR, Chennai</p>
+                            <div class="flex flex-between mt-s">
+                                <span class="price">₹4.5 Cr</span>
+                                <span class="beds">4 Beds • 5 Baths</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Property Card 2 -->
+                    <div class="card reveal" data-type="Villa" data-price="21000000" data-location="bengaluru">
+                        <div class="card-img img-zoom">
+                            <span class="tag">Modern</span>
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800"
+                                alt="Modern House">
+                        </div>
+                        <div class="card-content">
+                            <h3>Golden Glass House</h3>
+                            <p class="location">Whitefield, Bengaluru</p>
+                            <div class="flex flex-between mt-s">
+                                <span class="price">₹2.1 Cr</span>
+                                <span class="beds">3 Beds • 2 Baths</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Property Card 3 -->
+                    <div class="card reveal" data-type="Villa" data-price="128000000" data-location="bengaluru">
+                        <div class="card-img img-zoom">
+                            <span class="tag">Garden</span>
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800"
+                                alt="Estate">
+                        </div>
+                        <div class="card-content">
+                            <h3>The Royal Estate</h3>
+                            <p class="location">Sadashivnagar, Bengaluru</p>
+                            <div class="flex flex-between mt-s">
+                                <span class="price">₹12.8 Cr</span>
+                                <span class="beds">6 Beds • 8 Baths</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Property Card 4 -->
+                    <div class="card reveal" data-type="Penthouse" data-price="32000000" data-location="chennai">
+                        <div class="card-img img-zoom">
+                            <span class="tag">Minimalist</span>
+                            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&q=80&w=800"
+                                alt="Apartment">
+                        </div>
+                        <div class="card-content">
+                            <h3>Skyline Penthouse</h3>
+                            <p class="location">Anna Nagar, Chennai</p>
+                            <div class="flex flex-between mt-s">
+                                <span class="price">₹3.2 Cr</span>
+                                <span class="beds">3 Beds • 3 Baths</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Property Card 5 -->
+                    <div class="card reveal" data-type="Villa" data-price="42000000" data-location="chennai">
+                        <div class="card-img img-zoom">
+                            <span class="tag">Beachfront</span>
+                            <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&q=80&w=800"
+                                alt="Beach House">
+                        </div>
+                        <div class="card-content">
+                            <h3>Blue Horizon Cabin</h3>
+                            <p class="location">Besant Nagar, Chennai</p>
+                            <div class="flex flex-between mt-s">
+                                <span class="price">₹4.2 Cr</span>
+                                <span class="beds">4 Beds • 4 Baths</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Property Card 6 -->
+                    <div class="card reveal" data-type="Villa" data-price="85000000" data-location="bengaluru">
+                        <div class="card-img img-zoom">
+                            <span class="tag">Classic</span>
+                            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=800"
+                                alt="Classic House">
+                        </div>
+                        <div class="card-content">
+                            <h3>Vintage Oak Mansion</h3>
+                            <p class="location">Indiranagar, Bengaluru</p>
+                            <div class="flex flex-between mt-s">
+                                <span class="price">₹8.5 Cr</span>
+                                <span class="beds">5 Beds • 4 Baths</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-xl">
+                    <button class="btn btn-outline">Explore More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- BUY / RENT / SELL                            -->
+        <!-- ============================================ -->
+        <section id="services" class="services-section">
+            <div class="container grid grid-3">
+                <div class="service-card text-center">
+                    <div class="icon">🏠</div>
+                    <h3>Buy a House</h3>
+                    <p>Find your place with an immersive photo experience and most listings.</p>
+                </div>
+                <div class="service-card reveal text-center">
+                    <div class="icon">🏢</div>
+                    <h3>Rent a House</h3>
+                    <p>We’re creating a seamless online experience from shopping to the rent.</p>
+                </div>
+                <div class="service-card reveal text-center">
+                    <div class="icon">🔑</div>
+                    <h3>Sell a House</h3>
+                    <p>No matter what path you take to sell your home, we can help you navigate.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- VIDEO SECTION                                -->
+        <!-- ============================================ -->
+        <section id="video-tour" class="video-section">
+            <div class="container">
+                <div class="video-container">
+                    <video controls autoplay muted loop playsinline>
+                        <source src="assets/videos/video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- TESTIMONIALS                                 -->
+        <!-- ============================================ -->
+        <section id="testimonials" class="testimonials-section surface">
+            <div class="container text-center">
+                <span class="badge">Testimonials</span>
+                <h2>Hear From Our Clients</h2>
+                <div class="testimonial-slider mt-l flex flex-center">
+                    <div class="testimonial-card">
+                        <div class="flex flex-center">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200"
+                                alt="Client" class="client-photo">
+                        </div>
+                        <blockquote>"LuxeEstate made my dream of owning a villa a reality. Their attention to detail and
+                            professionalism is unmatched."</blockquote>
+                        <h4>Sarah Jenkins</h4>
+                        <p>Real Estate Investor</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="flex flex-center">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200"
+                                alt="Client" class="client-photo">
+                        </div>
+                        <blockquote>"The best experience I've had with any agency. They truly understand what luxury
+                            living means."</blockquote>
+                        <h4>James Harrison</h4>
+                        <p>Business Executive</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- AGENTS                                       -->
+        <!-- ============================================ -->
+        <section id="agents" class="agents-section">
+            <div class="container reveal">
+                <div class="flex flex-between">
+                    <h2>Our Special Agents</h2>
+                    <a href="#" class="btn btn-outline btn-sm">Meet More Team</a>
+                </div>
+                <div class="grid grid-4 mt-l">
+                    <div class="agent-card">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400"
+                            alt="Agent">
+                        <h4>John David</h4>
+                        <p>Senior Associate</p>
+                    </div>
+                    <div class="agent-card">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&get&fit=crop&q=80&w=400"
+                            alt="Agent">
+                        <h4>Michael Chen</h4>
+                        <p>Sales Executive</p>
+                    </div>
+                    <div class="agent-card">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400"
+                            alt="Agent">
+                        <h4>Robert Fox</h4>
+                        <p>CEO & Founder</p>
+                    </div>
+                    <div class="agent-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400"
+                            alt="Agent">
+                        <h4>James Wilson</h4>
+                        <p>Real Estate Agent</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- FAQ                                          -->
+        <!-- ============================================ -->
+        <section id="faq" class="faq-section surface">
+            <div class="container reveal">
+                <div class="text-center">
+                    <span class="badge">FAQ</span>
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="grid grid-1 mt-l faq-list">
+                    <div class="faq-item">
+                        <div class="faq-header flex flex-between">
+                            <h4>How do I buy a home with LuxeEstate?</h4>
+                            <span class="icon">▼</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Browse our exclusive listings, schedule a viewing with one of our expert agents, and we
+                                will guide you through the entire negotiation and legal process.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header flex flex-between">
+                            <h4>What are the commission rates?</h4>
+                            <span class="icon">▼</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Our commission rates are competitive and vary based on the property type and service
+                                level. Contact us for a personalized quote.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header flex flex-between">
+                            <h4>Do you offer rental management?</h4>
+                            <span class="icon">▼</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Yes, we provide full-service rental management including tenant screening, maintenance
+                                coordination, and rent collection.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header flex flex-between">
+                            <h4>How do I list my property?</h4>
+                            <span class="icon">▼</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Simply click on the "Sell" tab or contact our office. We'll perform a market analysis and
+                                create a premium marketing strategy for your home.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter CTA -->
+        <section class="newsletter-section">
+            <div class="container reveal">
+                <div class="newsletter-box glass text-center">
+                    <h2>Stay Updated on Latest Property</h2>
+                    <div class="flex mt-m">
+                        <input type="email" placeholder="Enter your email" class="form-input">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================ -->
+    <!-- FOOTER                                       -->
+    <!-- ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid grid-4">
+                <div class="footer-brand">
+                    <h3>LuxeEstate</h3>
+                    <p>Building trust and delivering excellence in real estate for over 15 years.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Real Estate</h4>
+                    <ul>
+                        <li><a href="#">Luxury Villa</a></li>
+                        <li><a href="#">Modern House</a></li>
+                        <li><a href="#">Penthouse</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legals</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom mt-xl flex flex-between">
+                <p>&copy; 2025 LuxeEstate. All rights reserved.</p>
+                <div class="social-links flex">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">X</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Property Details Modal -->
+    <div id="property-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body grid grid-2">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="Property Image">
+                </div>
+                <div class="modal-details">
+                    <span id="modal-tag" class="badge"></span>
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-location" class="location text-muted"></p>
+                    <h3 id="modal-price" class="price mt-m"></h3>
+                    <p id="modal-beds" class="mt-s"></p>
+                    <div class="divider mt-m mb-m" style="height: 1px; background: var(--border-color);"></div>
+                    <h4>Description</h4>
+                    <p class="mt-s text-muted">Experience luxury living in this stunning property. Featuring
+                        state-of-the-art amenities, spacious interiors, and breathtaking views, this home is designed
+                        for those who appreciate the finer things in life.</p>
+                    <div class="mt-l">
+                        <button class="btn btn-primary w-100">Schedule Viewing</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- GSAP Core and ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Application Logic -->
+    <script src="js/utils.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
